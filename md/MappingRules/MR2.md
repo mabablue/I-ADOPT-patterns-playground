@@ -1,7 +1,7 @@
 - type: Mapping Rule
 - id: [MR2](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/mapping/MR2.md)
 - title: Column content to areal density 
-- source_pattern: [ODP35](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/ODP33.md)
+- source_pattern: [VCP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/CommunityPatterns/AtmosphericSciences/VCP127.md))
 - target_pattern: [ODP33](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/ODP35.md)
 - mapping_predicate: exactMatch
 - object:
