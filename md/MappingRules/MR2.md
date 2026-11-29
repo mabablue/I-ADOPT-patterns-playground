@@ -1,7 +1,24 @@
 - type: Mapping Rule
 - id: [MR2](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/mapping/MR2.md)
-- title: Column content to areal density 
-- source_pattern: [VCP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/CommunityPatterns/AtmosphericSciences/VCP127.md)
-- target_pattern: [VDP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GenericPatterns/VariableDesignPatterns/VDP127.md)
-- mapping_predicate: exactMatch
-- object:
+- title: Column content to areal density
+- description: Implicit area is moved explicitly into the denominator of an asymmetric system; the constraint on the property moves to a constraint on the denominator.
+- patterns:
+  - source_pattern: [VCP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/CommunityPatterns/AtmosphericSciences/VCP127.md)
+  - target_pattern: [VDP127](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GenericPatterns/VariableDesignPatterns/VDP127.md)
+  - mapping_predicate: skos:exactMatch
+- hasProperty:
+  - source_property: column content
+  - target_property: areal density
+  - mapping_predicate: skos:broadMatch
+- hasObjectOfInterest:
+  - source_OoI: ?entity
+  - target_OoI:
+    - hasNumerator: ?entity
+    - hasDenominator: area
+  - mapping_predicate: skos:exactMatch
+- hasConstraint:
+  - source_constraint:
+    - constrains: ?source_property
+  - target_constraint:
+    - constrains: ?target_denominator
+  - mapping_predicate: skos:relatedMatch
