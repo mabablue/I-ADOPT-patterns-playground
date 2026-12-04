@@ -13,11 +13,11 @@ flowchart TD
     B -- Volume -->G{Is it a mixture <br> of substances?}:::white
     G -- false:VolumicDensity-->H[INTRINSIC <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP126.yaml'>VDP126</a>]
     G--> |true|J{Is it count per <br>  volume?}:::white
-    J --> |true|I[VOLUMIC <br> NUMBER DENSITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP125.yaml'>VDP125</a>]
+    J --> |true|I[Count <br> per Volume <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP125.yaml'>VDP125</a>]
     J --> |false|M[CONCENTRATION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP128.md'>VDP128</a>]
     I --> N
-    C --Amount of Substance --> F[Areic Amount <br> of Substance <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP142.md'>VDP142</a>]
-    C --Entity --> K[Areal Number <br> Density <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP127.md'>VDP127</a>]
+    C --Amount of Substance --> F[Amount of Substance <br> per Area <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP142.md'>VDP142</a>]
+    C --Entity --> K[Entity <br> per Area <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP127.md'>VDP127</a>]
     F --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP35.md'>VDP35</a>]:::satblue
     K --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP35.md'>VDP35</a>]:::satblue
     D --> O[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP33.yaml'>VDP33</a>]:::satblue
