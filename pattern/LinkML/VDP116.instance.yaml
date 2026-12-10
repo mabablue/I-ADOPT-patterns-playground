@@ -1,0 +1,10 @@
+id: https://i-adopt.github.io/Corpus/Technical%20Sciences/Technical%20Engineering/AOA.ttl.html
+label: "Aircraft Angle of Attack"
+comment: >-
+  Aircraft Angle of Attack measured in degrees. The angle at which a straight line from the leading edge to the trailing edge of an aircraft’s wing meets the relative wind.
+hasObjectOfInterest:
+  hasPart:
+     -label "wing chord line" .
+     -label "relative wind vector" .
+hasMatrix: https://www.wikidata.org/entity/Q11436
+hasProperty: https://qudt.org/vocab/quantitykind/PlaneAngle
