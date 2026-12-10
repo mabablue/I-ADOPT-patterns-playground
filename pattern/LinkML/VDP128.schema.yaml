@@ -31,6 +31,12 @@ classes:
       - comment
       - hasObjectOfInterest
       - hasProperty
+  AsymmetricSystem:
+    class_uri: iop:AsymmetricSystem
+    description: ODP35 (ratio).
+    slots:
+      - hasNumerator
+      - hasDenominator
 
 slots:
   id:
@@ -42,7 +48,15 @@ slots:
     slot_uri: rdfs:comment
   hasObjectOfInterest:
     slot_uri: iop:hasObjectOfInterest
-    description: ODP35 (ratio)
+    range: Asymmetric System
+    inlined: true
+    required: true
+  hasNumerator:
+    slot_uri: iop:hasNumerator
+    range: uriorcurie
+    required: true
+  hasDenominator:
+    slot_uri: iop:hasDenominator
     range: uriorcurie
     required: true
   hasProperty:
