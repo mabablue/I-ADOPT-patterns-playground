@@ -1,0 +1,66 @@
+id: 
+name: iadopt_vdp116
+title: I-ADOPT variable, design pattern VDP116 (angle of attack)
+description: >-
+  Minimal LinkML rendering of an I-ADOPT variable that follows VDP127:
+  object of interest is a symmetric system (ODP34) with two euql parts. 
+  Shape (AOA.ttl).
+version: 0.1.0
+license: https://creativecommons.org/publicdomain/zero/1.0/
+see_also:
+  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/ebf5cc6ebbab80fb432ea5701bd86cd614be1f7a/pattern/VDP116.yaml
+  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/1a9d4b3d085f86e6fcb6f0bcf489b093911192de/md/GenericPatterns/ObjectOfInterestDesignPatterns/ODP34.md
+  - https://github.com/mabablue/I-ADOPT-examples-playground/blob/main/ECV/Atmosphere/AOA.ttl
+prefixes:
+  linkml: https://w3id.org/linkml/
+  iop: https://w3id.org/iadopt/ont/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  ex: http://example.org/iadopt/challenge/
+default_prefix: iop
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  Variable:
+    class_uri: iop:Variable
+    tree_root: true
+    slots:
+      - id
+      - label
+      - comment
+      - hasObjectOfInterest
+      - hasMatrix
+      - hasProperty
+  SymmetricSystem:
+    class_uri: iop:SymmetricSystem
+    description: ODP34 (two equal).
+    slots:
+      - hasPart
+        - _:b1
+        - _:b2
+
+slots:
+  id:
+    identifier: true
+    range: uriorcurie
+  label:
+    slot_uri: rdfs:label
+  comment:
+    slot_uri: rdfs:comment
+  hasObjectOfInterest:
+    slot_uri: iop:hasObjectOfInterest
+    range: AsymmetricSystem
+    inlined: true
+    required: true
+  hasPart:
+    slot_uri: iop:hasPart
+    range: uriorcurie
+    required: true
+  hasMatrix:
+    slot_uri: iop:hasMatrix
+    range: uriorcurie
+  hasProperty:
+    slot_uri: iop:hasProperty
+    range: uriorcurie
+    required: true
