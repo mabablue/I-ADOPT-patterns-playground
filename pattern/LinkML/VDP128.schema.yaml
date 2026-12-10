@@ -1,0 +1,51 @@
+id: 
+name: VDP128
+title: I-ADOPT variable
+description: >-
+  Minimal LinkML rendering of an I-ADOPT variable that follows VDP128:
+  object of interest is an assymetric system (ODP35)
+  Shape of (OzoneCV.ttl).
+version: 0.1.0
+license: https://creativecommons.org/publicdomain/zero/1.0/
+see_also:
+  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/ebf5cc6ebbab80fb432ea5701bd86cd614be1f7a/pattern/domain_patterns/VDP128.md
+  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/ODP35.md
+  - https://github.com/mabablue/I-ADOPT-examples-playground/blob/main/ECV/Atmosphere/C27_IsobutyleneConcentration.ttl
+prefixes:
+  linkml: https://w3id.org/linkml/
+  iop: https://w3id.org/iadopt/ont/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  ex: http://example.org/iadopt/challenge/
+default_prefix: iop
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  Variable:
+    class_uri: iop:Variable
+    tree_root: true
+    slots:
+      - id
+      - label
+      - comment
+      - hasObjectOfInterest
+      - hasProperty
+
+slots:
+  id:
+    identifier: true
+    range: uriorcurie
+  label:
+    slot_uri: rdfs:label
+  comment:
+    slot_uri: rdfs:comment
+  hasObjectOfInterest:
+    slot_uri: iop:hasObjectOfInterest
+    description: ODP35 (ratio)
+    range: uriorcurie
+    required: true
+  hasProperty:
+    slot_uri: iop:hasProperty
+    range: uriorcurie
+    required: true
