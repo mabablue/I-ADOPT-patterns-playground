@@ -1,0 +1,9 @@
+
+id: https://i-adopt.github.io/Corpus/Technical%20Sciences/Chemical%20Engineering/C27_IsobutyleneConcentration.ttl.html
+label: "Mass concentration of isobutylene in chloroform"
+comment: >-
+  Mass concentration of isobutylene in chloroform, measured in g/l.
+hasObjectOfInterest:
+  hasNumerator: https://www.wikidata.org/entity/Q776976
+  hasDenominator: https://www.wikidata.org/entity/Q172275
+hasProperty: https://qudt.org/vocab/quantitykind/MassConcentration
