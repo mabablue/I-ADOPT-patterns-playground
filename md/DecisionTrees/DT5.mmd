@@ -1,0 +1,34 @@
+---
+title: PROPERTY RATIO - OBJECT OF INTEREST
+---
+flowchart TD
+    A[Ratio without <br> Time; <br> different <br> Quantities] --> B{What is the <br> denominator?}:::white
+    B -- Area -->C{What is the <br> numerator?}:::white
+    B -- Mass -->E{What is the <br> numerator?}:::white
+    B -- Amount of Substance --> R{What is the <br> numerator?}:::white
+    B -- Length -->D[LINEIC DENSITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP123.yaml'>VDP123</a>]
+    E -- Amount of Substance --> P[AMOUNT OF SUBSTANCE <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP122.yaml'>VDP122</a>]
+    E -- Radioactive activity --> Q[RADIOACTIVITY CONTENT <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP135.yaml'>VDP135</a>]
+    E -- Entity --> L[ENTITY  <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP121.yaml'>VDP121</a>]
+    B -- Volume -->G{Is it a mixture <br> of substances?}:::white
+    G -- false:VolumicDensity-->H[INTRINSIC <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP126.yaml'>VDP126</a>]
+    G--> |true|J{Is it count per <br>  volume?}:::white
+    J --> |true|I[COUNT <br> per VOLUME <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP125.yaml'>VDP125</a>]
+    J --> |false|M[CONCENTRATION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP128.md'>VDP128</a>]
+    I --> N
+    C --Amount of Substance --> F[AMOUNT OF SUBSTANCE <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP142.md'>VDP142</a>]
+    C --Entity --> K[ENTITY <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP127.md'>VDP127</a>]
+    F --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP35.md'>VDP35</a>]:::satblue
+    K --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP35.md'>VDP35</a>]:::satblue
+    D --> O[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP33.yaml'>VDP33</a>]:::satblue
+    R -- Energy --> S[ENERGY per <br> AMOUNT of SUBSTANCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP134.yaml'>VDP134</a>]
+    H --> O
+    P --> N
+    M --> N
+    S --> O
+    Q --> N
+    L --> N
+   classDef blue fill:#90D5FF
+   classDef satblue fill:#57B9FF 
+   classDef white fill:#f3f6f4
+   classDef green fill:#6aa84f
