@@ -15,4 +15,4 @@ associated_mapping: []
 path: "DT0:Units(T) -> DT2:Length(F) -> OtherFund(T) -> Normalized(T) => VDP115"
 alt_path: null
 example: null
-gh_issue: null
+gh_issue: https://github.com/mabablue/I-ADOPT-examples-playground/issues/138
