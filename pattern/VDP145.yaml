@@ -1,0 +1,16 @@
+type: Variable Design Pattern
+subtype: Property Pattern
+id: https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP145.yaml
+name: content
+definition: Quantity per area. 
+design: OoI with single. 
+ObjectOfInterest: Single
+Matrix: null
+required_constraint: null
+constrained_component: null
+associated_patterns: []
+associated_mapping: []
+path: "DT0:Units(T) -> DT2:Length(T) -> Distinct(F) -> 2Equal(T) -> Constrained(T) => VDP133"
+alt_path: null
+example: ozone content
+gh_issue: https://github.com/mabablue/I-ADOPT-examples-playground/issues/138
