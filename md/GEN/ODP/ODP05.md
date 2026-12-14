@@ -1,6 +1,6 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
-- id: [ODP35](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/ODP35.md)
+- id: [ODP05](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP05.md)
 - name: ratio
 - definition: An asymmetric system that compares two entities or quantities by division, characterizing one relative to another through distinct numerator and denominator roles.
 - design: Object of interest with an asymmetric system having numerator and denominator description roles.
