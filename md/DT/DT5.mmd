@@ -29,6 +29,13 @@ flowchart TD
     %% Amount of substance denominator (Molar property -> SINGLE / VDP33)
     R -- Energy --> S[ENERGY per <br> AMOUNT of SUBSTANCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP134.yaml'>VDP134</a>]
 
+    %% Rule B & C (Material substance/phase denominator) -> RATIO / AsymmetricSystem (VDP35)
+    P --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP35.md'>VDP35</a>]:::satblue
+    Q --> N
+    L --> N
+    M --> N
+
+
     %% Terminal Pattern Routing
     %% Rule A (Geometric extent), Count per Volume, & Intrinsic -> SINGLE (VDP33)
     D --> O[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP33.yaml'>VDP33</a>]:::satblue
@@ -39,11 +46,6 @@ flowchart TD
     S --> O
     U --> O
 
-    %% Rule B & C (Material substance/phase denominator) -> RATIO / AsymmetricSystem (VDP35)
-    P --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP35.md'>VDP35</a>]:::satblue
-    Q --> N
-    L --> N
-    M --> N
 
 
    classDef blue fill:#90D5FF
