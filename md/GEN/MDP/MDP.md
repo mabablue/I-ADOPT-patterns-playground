@@ -1,0 +1,7 @@
+- type: Design Pattern
+- subtype: Matrix Design Pattern
+- id: [MDP01](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/MDP/MDP01.md)
+- name: embedding material
+- definition: The matrix represents a material surrounding the object of interest. 
+- design: The matrix must be of another material than the object of interest. If the material is the same, the description component has a context object role.
+- gh_issue: issue #142
