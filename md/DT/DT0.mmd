@@ -12,17 +12,17 @@ flowchart TD
     
     %% Categorical Branch (Binary, Nominal, Ordinal)
     C -- categorical --> D{Which <br> categorical <br> scale applies?}:::white
-    D -- binary --> E[BOOLEAN <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP103.yaml'>VDP103</a><br>]
-    D -- nominal -->F[NOMINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP101.md'>VDP101</a><br>]
-    D -- ordinal -->G[ORDINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP102.yaml'>VDP102</a><br>]
+    D -- binary --> E[BOOLEAN <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP103.md'>VDP103</a><br>]
+    D -- nominal -->F[NOMINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP101.md'>VDP101</a><br>]
+    D -- ordinal -->G[ORDINAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP102.md'>VDP102</a><br>]
     C -- quantitative -->H{Which <br> quantitative <br> scale applies?}:::white
     H -- natural-numbers -->I{Normalized?}:::white
-    I --> |true|Q[NORMALIZED <br> COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP124.yaml'>VDP108</a><br>]
-    I --> |false|P[COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP104.yaml'>VDP104</a><br>]
-    H -- non-count-discrete -->O[DISCRETE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP105.yaml'>VDP105</a><br>]
-    H -- time-instant -->K[INSTANT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP137.yaml'>VDP106</a><br>]
-    H -- continuous-intermediates -->L[INTERVAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP107.yaml'>VDP107</a><br>]
-    H -- ratio -->M[DECIMAL VALUE <br> UNITLESS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT1.mmd'>DT1</a><br>]
+    I --> |true|Q[NORMALIZED <br> COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP108.md'>VDP108</a><br>]
+    I --> |false|P[COUNT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP104.md'>VDP104</a><br>]
+    H -- non-count-discrete -->O[DISCRETE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP105.md'>VDP105</a><br>]
+    H -- time-instant -->K[INSTANT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP106.md'>VDP106</a><br>]
+    H -- continuous-intermediates -->L[INTERVAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP107.md'>VDP107</a><br>]
+    H -- ratio -->M[DECIMAL VALUE <br> UNITLESS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/edit/main/md/DT/DT1.mmd'>DT1</a><br>]
 
     classDef blue fill:#90D5FF
     classDef satblue fill:#57B9FF
