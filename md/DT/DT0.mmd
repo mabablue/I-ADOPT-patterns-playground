@@ -5,7 +5,7 @@ flowchart TD
     A[Check <br> observation <br> results or <br> description] --> B{Are units  <br> associated with <br> the result values? <br> Percentage is <br> not a unit}:::white
     
     %% Branch: Units Present -> QUANTITY (Ratio Scale with Units)
-    B --> |true|N[QUANTITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT2.mmd'>DT2</a><br>]
+    B --> |true|N[QUANTITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT2.mmd</a><br>]
     
     %% Branch: Unitless Path
     B --> |false|C{Are the results <br> categorical <br> or quantitative?}:::white
@@ -22,7 +22,7 @@ flowchart TD
     H -- non-count-discrete -->O[DISCRETE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP105.yaml'>VDP105</a><br>]
     H -- time-instant -->K[INSTANT <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP137.yaml'>VDP106</a><br>]
     H -- continuous-intermediates -->L[INTERVAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP107.yaml'>VDP107</a><br>]
-    H -- ratio -->M[DECIMAL VALUE <br> UNITLESS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT1.mmd'>DT1</a><br>]
+    H -- ratio -->M[DECIMAL VALUE <br> UNITLESS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT1.mmd'>DT1</a><br>]
 
     classDef blue fill:#90D5FF
     classDef satblue fill:#57B9FF
