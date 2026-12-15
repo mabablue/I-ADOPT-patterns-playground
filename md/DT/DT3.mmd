@@ -5,24 +5,24 @@ flowchart TD
     A[Derived quantitative <br> property] --> AB{Is it an intrinsic, <br> inherent <br> characteristic?}:::white
     AB --> |true|Y[INTRINSIC <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP126.yaml'>VDP126</a>]
     AB --> |false|ABB{Is it atomic <br> derived?}:::white
-    ABB --> |true|Z[ATOMIC DERIVED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP140.yaml'>VDP140</a>]
+    ABB --> |true|Z[ATOMIC DERIVED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP140.yaml'>VDP127</a>]
     ABB --> |false|B{Is the unit a <br> ratio?<br>Check the units}:::white
     B --> |true|N{Time in the <br> denominator?}:::white
     B --> |false|D{Is it involving <br>a variance or a<br> confidence <br> interval?}:::white
-    D --> |true|G[STATISTICAL <br> PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP136.yaml'>VDP136</a>]
+    D --> |true|G[STATISTICAL <br> PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP136.yaml'>VDP129</a>]
     D --> |false|F[<a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT2.mmd'>DT1</a>]
     N --> |true|E{Measure of an <br> occurrence?}:::white
     E --> |false|K[FLUX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT4.mmd'> DT4</a>]
-    E --> |true|J[EVENT RATE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP118.yaml'>VDP118</a>]
+    E --> |true|J[EVENT RATE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP118.yaml'>VDP128</a>]
     N --> |false|O{Involving <br> different <br> quantities?}:::white
     O --> |true|P[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/Decision_trees/DT5.mmd'> DT5</a>]
     O --> |false|Q{Involving <br> different <br> physical <br> entities?}:::white
     Q --> |false|R{Is one of the <br> two an external <br> reference?}:::white
-    R --> |false|L[ANGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP116.yaml'>VDP116</a>]
-    R --> |true|M[DIRECTION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP117.yaml'>VDP117</a>]
+    R --> |false|L[ANGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP116.yaml'>VDP130</a>]
+    R --> |true|M[DIRECTION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP117.yaml'>VDP131</a>]
     Q --> |true|S{Is it cover?}:::white
-    S --> |true|X[COVER <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP111.yaml'>VDP111</a>]
-    S --> |false|V[FRACTION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP110.yaml'>VDP110</a>]
+    S --> |true|X[COVER <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP111.yaml'>VDP110</a>]
+    S --> |false|V[FRACTION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP110.yaml'>VDP111</a>]
    classDef blue fill:#90D5FF
    classDef satblue fill:#57B9FF 
    classDef white fill:#f3f6f4
