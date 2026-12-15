@@ -5,7 +5,7 @@ flowchart TD
     A[PROPERTY <br> DERIVED <br> FROM RATIO/<br>PHYSICAL <br> RELATIONSHIP] --> B{Is it calculated <br> from comparing the <br> same physical <br> quantity?}:::white
     B --> |false|C[INDEX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP109.md'>VDP109</a>]
     B --> |true|D{Can the value <br> exceed 1.0?}:::white
-    D --> |false|E{Is it cover?}:::white
+    D --> |false|E{Is it areal ratio?}:::white
     D --> |true|L{Does the number <br> describe a <br> static spatial <br> geometry?}:::white
     E --> |true|G[COVER <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP110.md'>VDP110</a>]
     E --> |false|H{Is it probability <br> of occurrence?}:::white
@@ -13,6 +13,13 @@ flowchart TD
     H --> |true|J[PROBABILITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP114.md'>VDP114</a>]
     L --> |true|M[GEOMETRIC <br> RATIOS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP112.md'>VDP112</a>] 
     L --> |false|N[DIMENSIONLESS <br> PHYSICAL RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP113.md'>VDP113</a>]
+
+    C --> O[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
+    J --> O
+    M --> O
+    N --> O
+    G --> P[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md'>ODP05</a>]:::satblue
+    I --> P
    classDef blue fill:#90D5FF
    classDef satblue fill:#57B9FF 
    classDef white fill:#f3f6f4
