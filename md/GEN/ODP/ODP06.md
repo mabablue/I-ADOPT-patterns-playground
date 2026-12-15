@@ -1,7 +1,7 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
-- id: ODP36
-- name: ratio area
-- definition: An asymmetric system that compares two entities or quantities by division, characterizing one relative to another through distinct numerator and denominator roles.
-- design: Object of interest with an asymmetric system having numerator and denominator description roles. The denominator is area.
+- id: [ODP06](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP06.md)
+- name: reference
+- definition: An entity the endorses the role of reference for another entity.
+- design: A asymmetric system of type flow where the source is the reference of the target.
 - gh_issue: issue #128
