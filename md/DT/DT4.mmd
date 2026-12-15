@@ -4,14 +4,14 @@ title: PROPERTY FLUX
 flowchart TD
     A[FLUX: Time-based <br> Rate with <br> Physical Quantity <br> in the Numerator] --> B{mass or volume <br> in the <br> denominator?}:::white
     B --> |false|C{What is the <br> numerator?}:::white
-    C -- Energy/Quantum--> D[FLUX SIMPLIFIED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP129.yaml'>VDP129</a>]
+    C -- Energy/Quantum--> D[FLUX SIMPLIFIED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP133.yaml'>VDP132</a>]
     C -- Length --> E{Is it a vector <br> quantity?}:::white
-    E --> |true|J[VELOCITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP120.yaml'>VDP120</a] 
-    E --> |false|K[ATOMIC DERIVED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP140.yaml'>VDP140</a] 
+    E --> |true|J[VELOCITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP120.yaml'>VDP132</a] 
+    E --> |false|K[ATOMIC DERIVED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP140.yaml'>VDP127</a] 
     C -- Mass/Volume --> F{Area in the <br> denominator?}:::white
-    F --> |false|I[FLUX SIMPLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP130.yaml'>VDP130</a>]
+    F --> |false|I[FLUX SIMPLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP130.yaml'>VDP134</a>]
     F --> |true|G{Area constrained?}:::white 
-    G --> |true|H[FLUX COMPLEX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP131.yaml'>VDP131</a>]
+    G --> |true|H[FLUX COMPLEX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP131.yaml'>VDP135</a>]
     G --> |false|I
     B --> |true|H
    classDef blue fill:#90D5FF
