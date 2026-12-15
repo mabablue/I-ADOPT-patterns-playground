@@ -1,7 +1,7 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
 - id: [ODP03](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md)
-- name: Single
+- name: single
 - definition: A single, distinguishable "object" in the universe, for which a property is measured.
 - design: Object of interest with a single entity.
 - gh_issue: [water turbidity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/132)
