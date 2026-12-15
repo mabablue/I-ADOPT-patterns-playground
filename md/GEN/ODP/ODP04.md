@@ -1,0 +1,7 @@
+- type: Design Pattern
+- subtype: ObjectOfInterest Design Pattern
+- id: [ODP04](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP04.md)
+- name: two equal
+- definition: A system of entities with two parts having the same role in the description.
+- design: Object of interest with a symmetric system.
+- gh_issue: [water turbidity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/132)
