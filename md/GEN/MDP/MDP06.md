@@ -4,4 +4,5 @@
 - name: flow
 - definition: Flow of material.
 - design: The flow part of the flux  is respresented with a  system of source and target, via the respective properties hasSource and hasTarget.
+- gh_issue: issue #142
 
