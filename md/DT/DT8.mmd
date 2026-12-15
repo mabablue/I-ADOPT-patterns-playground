@@ -5,7 +5,7 @@ flowchart TD
     A(OBJECT OF<br> INTEREST):::satblue  --> AB{Is it involved <br> in a material <br> flow?}:::white
     AB --> |false|B{Is it involved <br> in a natural <br>process?}:::white
     AB --> |true|O[FLOW <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP45.yaml'>MDP06</a>]:::blue
-    B --> |true|C[NATURAL <br> PROCESS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/MDP04.yaml'>VDP</a>]:::blue
+    B --> |true|C[NATURAL <br> PROCESS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/MDP04.yaml'>MDP04</a>]:::blue
     B --> |false|D{Does it require a <br> reference area?}:::white
     D --> |false|E{Is it embedded <br> within a <br> different <br> material?}:::white
     D --> |true|F[REFERENCE AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/VDP44.yaml'>MDP05</a>]:::blue
