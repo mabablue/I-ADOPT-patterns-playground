@@ -4,11 +4,11 @@ title: QUANTITY
 flowchart TD
     A[Quantitative <br> Property] --> B{Which quantity/unit?}:::white
     B -- length -->E{Is it length <br> of a <br> distinct object?}:::white 
-    E --> |true|N[LENGTH <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP115.md'> VDP115</a>] 
     E --> |false|O{Is it distance <br> between two <br> equal objects?}:::white
     O --> |true|P{Is one object <br> constrained?}:::white
     P --> |false|R[DISTANCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP117.md'> VDP117</a>] 
     P --> |true|S[DISTANCE REF<br> <a https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP118.md'> VDP118</a>] 
+    E --> |true|N[LENGTH <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP115.md'> VDP115</a>] 
     O --> |false|Q[LENGTH REF <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP116.md'> VDP116</a>] 
     B -- mole -->C[AMOUNT OF SUBSTANCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP119.md'> VDP119</a>] 
     B -- temperture -->D[TEMPERATURE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP120.md'> VDP120</a>] 
