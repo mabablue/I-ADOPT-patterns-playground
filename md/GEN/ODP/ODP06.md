@@ -2,6 +2,6 @@
 - subtype: ObjectOfInterest Design Pattern
 - id: [ODP06](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP06.md)
 - name: reference
-- definition: An entity the endorses the role of reference for another entity.
+- definition: A system of entities where one entity endorses the role of reference for another entity.
 - design: A asymmetric system of type ratio where the denominator is the reference of the numerator.
 - gh_issue: issue #128
