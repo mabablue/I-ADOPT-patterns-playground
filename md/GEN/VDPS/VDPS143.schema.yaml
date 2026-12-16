@@ -1,9 +1,9 @@
 id: 
-name: VDP128
+name: VDP143
 title: I-ADOPT variable
 description: >-
   Minimal LinkML rendering of an I-ADOPT variable that follows VDP128:
-  object of interest is an assymetric system (ODP35)
+  object of interest is an assymetric system (ODP05)
   Shape of (OzoneCV.ttl).
 version: 0.1.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
