@@ -13,4 +13,4 @@
 - associated_mapping: null
 - path: "DT0:Units(T) -> DT2:Length(T) -> Distinct(F) -> 2Equal(F) => VDP107"
 - alt_path: null
-- gh_issue: [issue #10](https://github.com/mabablue/I-ADOPT-examples-playground/issues/10)
+- gh_issue: [Natural Sciences - Atmosheric Science - C4 Atmospheric boundary layer height defined by temperature inversion #10](https://github.com/mabablue/I-ADOPT-examples-playground/issues/10)
