@@ -2,15 +2,11 @@ id:
 name: VDP143
 title: I-ADOPT variable
 description: >-
-  Minimal LinkML rendering of an I-ADOPT variable that follows VDP128:
+  Minimal LinkML rendering of an I-ADOPT variable that follows VDP143:
   object of interest is an assymetric system (ODP05)
   Shape of (OzoneCV.ttl).
 version: 0.1.0
 license: https://creativecommons.org/publicdomain/zero/1.0/
-see_also:
-  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/ebf5cc6ebbab80fb432ea5701bd86cd614be1f7a/pattern/domain_patterns/VDP128.md
-  - https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/pattern/ODP35.md
-  - https://github.com/mabablue/I-ADOPT-examples-playground/blob/main/ECV/Atmosphere/C27_IsobutyleneConcentration.ttl
 prefixes:
   linkml: https://w3id.org/linkml/
   iop: https://w3id.org/iadopt/ont/
@@ -33,7 +29,7 @@ classes:
       - hasProperty
   AsymmetricSystem:
     class_uri: iop:AsymmetricSystem
-    description: ODP35 (ratio).
+    description: ODP05 (ratio).
     slots:
       - hasNumerator
       - hasDenominator
