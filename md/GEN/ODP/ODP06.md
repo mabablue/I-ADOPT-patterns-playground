@@ -3,5 +3,5 @@
 - id: [ODP06](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP06.md)
 - name: reference
 - definition: A system of entities where one entity endorses the role of reference for another entity.
-- design: A asymmetric system of type ratio where the denominator is the reference of the numerator.
+- design: An asymmetric system of type flow where the denominator is the target of the entity for which the property is observed.
 - gh_issue: issue #128
