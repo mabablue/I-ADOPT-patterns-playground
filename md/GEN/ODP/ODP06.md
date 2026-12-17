@@ -4,4 +4,4 @@
 - name: reference
 - definition: A system of entities where one entity endorses the role of reference for another entity.
 - design: An asymmetric system of type flow where the denominator is the target of the entity for which the property is observed.
-- gh_issue: issue #128
+- gh_issue: [nearest neighbour habitat patch](https://github.com/mabablue/I-ADOPT-examples-playground/issues/19)
