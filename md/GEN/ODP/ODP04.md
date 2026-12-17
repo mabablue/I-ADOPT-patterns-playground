@@ -4,4 +4,4 @@
 - name: two equal
 - definition: A system of entities with two parts having the same role in the description.
 - design: Object of interest with a symmetric system.
-- gh_issue: [water turbidity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/132)
+- gh_issue: [Angle of Attack](https://github.com/mabablue/I-ADOPT-examples-playground/issues/104)
