@@ -4,4 +4,4 @@
 - name: single
 - definition: A single, distinguishable "object" in the universe, for which a property is measured.
 - design: Single entity.
-- gh_issue: [water turbidity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/132)
+- gh_issue: [building](https://github.com/mabablue/I-ADOPT-examples-playground/issues/166)
