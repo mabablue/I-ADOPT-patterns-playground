@@ -1,7 +1,7 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
 - id: [ODP07](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP07.md)
-- name: event
-- definition: A property of the property taking the role of the observed object. 
+- name: property
+- definition: A property taking the role of the observed object when there is a property of a property. 
 - design: Single entity.
 - gh_issue: [difference](https://github.com/mabablue/I-ADOPT-examples-playground/issues/71)
