@@ -3,5 +3,5 @@
 - id: [ODP05](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP05.md)
 - name: ratio
 - definition: A system of entities which are compared by division, quantifying the proportion, fraction, or rate of a numerator entity relative to a reference denominator entity.
-- design: Object of interest with an asymmetric system having numerator and denominator description roles.
-- gh_issue: [issue #128](https://github.com/mabablue/I-ADOPT-examples-playground/issues/128)
+- design: Asymmetric system having numerator and denominator description roles.
+- gh_issue: [isobutylene in chloroform](https://github.com/mabablue/I-ADOPT-examples-playground/issues/33)
