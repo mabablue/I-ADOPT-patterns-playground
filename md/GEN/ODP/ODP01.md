@@ -4,4 +4,4 @@
 - name: event
 - definition: A bounded spatio-temporal occurrence, action, or change of state.
 - design: Object of interest with a single entity.
-- gh_issue: [water turbidity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/132)
+- gh_issue: [date of birth](https://github.com/mabablue/I-ADOPT-examples-playground/issues/113)
