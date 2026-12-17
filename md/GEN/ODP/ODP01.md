@@ -3,5 +3,5 @@
 - id: [ODP01](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP01.md)
 - name: event
 - definition: A bounded spatio-temporal occurrence, action, or change of state.
-- design: Object of interest with a single entity.
+- design: Single entity.
 - gh_issue: [birth](https://github.com/mabablue/I-ADOPT-examples-playground/issues/113)
