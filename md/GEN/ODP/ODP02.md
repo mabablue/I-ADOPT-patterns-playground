@@ -4,4 +4,4 @@
 - name: process
 - definition: A dynamic, time-bound phenomenon or activity that unfolds over time and involves changes, movements, or interactions among participating objects.
 - design: Object of interest with a single entity.
-- gh_issue: [water turbidity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/132)
+- gh_issue: [family activity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/110)
