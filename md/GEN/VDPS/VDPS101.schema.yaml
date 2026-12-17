@@ -1,0 +1,46 @@
+id: https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDPS/VDPS101.md
+name: VDPS101
+title: I-ADOPT variable
+description: >-
+  Minimal LinkML rendering of an I-ADOPT variable that follows VDP101:
+  object of interest: single (ODP03)
+  Shape of (OzoneCV.ttl).
+version: 0.1.0
+license: https://creativecommons.org/publicdomain/zero/1.0/
+prefixes:
+  linkml: https://w3id.org/linkml/
+  iop: https://w3id.org/iadopt/ont/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  ex: http://example.org/iadopt/challenge/
+default_prefix: iop
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  Variable:
+    class_uri: iop:Variable
+    tree_root: true
+    slots:
+      - id
+      - label
+      - comment
+      - hasObjectOfInterest
+      - hasProperty
+
+slots:
+  id:
+    identifier: true
+    range: uriorcurie
+  label:
+    slot_uri: rdfs:label
+  comment:
+    slot_uri: rdfs:comment
+  hasObjectOfInterest:
+    slot_uri: iop:hasObjectOfInterest
+    range: uriorcurie
+    required: true
+  hasProperty:
+    slot_uri: iop:hasProperty
+    range: uriorcurie
+    required: true
