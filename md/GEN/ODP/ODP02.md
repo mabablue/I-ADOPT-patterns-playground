@@ -3,5 +3,5 @@
 - id: [ODP02](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP02.md)
 - name: process
 - definition: A dynamic, time-bound phenomenon or activity that unfolds over time and involves changes, movements, or interactions among participating objects.
-- design: Object of interest with a single entity.
+- design: Single entity.
 - gh_issue: [family activity](https://github.com/mabablue/I-ADOPT-examples-playground/issues/110)
