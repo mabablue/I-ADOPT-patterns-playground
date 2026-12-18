@@ -3,40 +3,40 @@ title: PROPERTY RATIO - OBJECT OF INTEREST
 ---
 flowchart TD
     A[Ratio without <br> Time; <br> different <br> Quantities] --> B{What is the <br> denominator?}:::white
-    B -- Entity --> U[QUANTITY <br> per ENTITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP136.md'>VDP136</a>]
+    B -- Entity --> U[QUANTITY <br> per ENTITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP135.md'>VDP135</a>]
     B -- Area --> C{CONTENT: <br> Is area constraint?}:::white
     B -- Mass --> E{What is the <br> numerator?}:::white
     B -- Amount of Substance --> R{What is the <br> numerator?}:::white
-    B -- Length --> D[LINEIC DENSITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP141.md'>VDP141</a>]
+    B -- Length --> D[LINEIC DENSITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP140.md'>VDP140</a>]
     B -- Volume --> G{Is it a mixture <br> or multi-phase <br> substance?}:::white
 
     C -- true --> EF{What is the <br> numerator?}:::white
     C -- false --> CD{What is the <br> numerator?}:::white
     
     %% Mass denominator (Rule EF -> AsymmetricSystem / VDP35)
-    EF -- Amount of Substance --> FG[AMOUNT OF SUBSTANCE <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP147.md'>VDP147</a>]
-    EF -- Entity --> KI[ENTITY <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP148.md'>VDP148</a>]
-    EF -- Mass --> TR[MASS <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP149.md'>VDP149</a>]
+    EF -- Amount of Substance --> FG[AMOUNT OF SUBSTANCE <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP146.md'>VDP146</a>]
+    EF -- Entity --> KI[ENTITY <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP147.md'>VDP147</a>]
+    EF -- Mass --> TR[MASS <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP148.md'>VDP148</a>]
 
     %% Mass denominator (Rule B -> AsymmetricSystem / VDP35)
-    E -- Amount of Substance --> P[AMOUNT OF SUBSTANCE <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP144.md'>VDP144</a>]
-    E -- Radioactive activity --> Q[RADIOACTIVITY CONTENT <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP145.md'>VDP145</a>]
-    E -- Entity --> L[ENTITY <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP146.md'>VDP146</a>]
+    E -- Amount of Substance --> P[AMOUNT OF SUBSTANCE <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP143.md'>VDP143</a>]
+    E -- Radioactive activity --> Q[RADIOACTIVITY CONTENT <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP144.md'>VDP144</a>]
+    E -- Entity --> L[ENTITY <br> per MASS <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP145.md'>VDP145</a>]
 
     %% Volume denominator (Rule C -> Split intrinsic/count vs concentration)
-    G -- false: VolumicDensity --> H[INTRINSIC <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP126.md'>VDP126</a>]
+    G -- false: VolumicDensity --> H[INTRINSIC <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP125.md'>VDP125</a>]
     G -- true --> J{Is it count per <br> volume?}:::white
-    J -- true --> I[ENTITY <br> per VOLUME <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP142.md'>VDP142</a>]
-    J -- false --> M[CONCENTRATION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP143.md'>VDP143</a>]
+    J -- true --> I[ENTITY <br> per VOLUME <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP141.md'>VDP141</a>]
+    J -- false --> M[CONCENTRATION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP142.md'>VDP142</a>]
 
-    %% Area denominator (Rule A -> Geometric normalization -> SINGLE / VDP33)
-    CD -- Amount of Substance --> F[AMOUNT OF SUBSTANCE <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP137.md'>VDP137</a>]
-    CD -- Entity --> K[ENTITY <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP138.md'>VDP138</a>]
-    CD -- Mass --> T[MASS <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP139.md'>VDP139</a>]
-    %% Amount of substance denominator (Molar property -> SINGLE / VDP33)
-    R -- Energy --> S[ENERGY per <br> AMOUNT of SUBSTANCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP140.md'>VDP140</a>]
+    %% Area denominator (Rule A -> Geometric normalization -> SINGLE / VDP03)
+    CD -- Amount of Substance --> F[AMOUNT OF SUBSTANCE <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP136.md'>VDP136</a>]
+    CD -- Entity --> K[ENTITY <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP137.md'>VDP137</a>]
+    CD -- Mass --> T[MASS <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP138.md'>VDP138</a>]
+    %% Amount of substance denominator (Molar property -> SINGLE / VDP03)
+    R -- Energy --> S[ENERGY per <br> AMOUNT of SUBSTANCE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP139.md'>VDP139</a>]
 
-    %% Rule B & C (Material substance/phase denominator) -> RATIO / AsymmetricSystem (VDP35)
+    %% Rule B & C (Material substance/phase denominator) -> RATIO / AsymmetricSystem (VDP05)
     P --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP05.md'>ODP05</a>]:::satblue
     Q --> N
     L --> N
