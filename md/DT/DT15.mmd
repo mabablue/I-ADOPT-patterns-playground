@@ -1,11 +1,7 @@
 flowchart TD
     A[Derived quantitative <br> property] --> AB{Is it an intrinsic, <br> inherent <br> characteristic?}:::white
     AB --> |true|Y[INTRINSIC <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP125.md'>VDP125</a>]
-    AB --> |false|ABB{Is it atomic <br> derived?}:::white
-    ABB --> |true|VEC{"Is it a vector <br> quantity (magnitude <br> + direction)?"}:::white
-    VEC --> |true|VEL[VELOCITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP131.md'>VDP131</a>]
-    VEC --> |false|Z[ATOMIC DERIVED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP126.md'>VDP126</a>]
-    ABB --> |false|B{Is the unit a <br> ratio?<br>Check the units}:::white
+    AB --> |false|B{Is the unit a <br> ratio?<br>Check the units}:::white
     B --> |true|N{Time in the <br> denominator?}:::white
     B --> |false|D{Is it involving <br>a variance or a<br> confidence <br> interval?}:::white
     D --> |true|G[STATISTICAL <br> PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP128.md'>VDP128</a>]
