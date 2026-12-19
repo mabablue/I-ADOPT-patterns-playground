@@ -5,7 +5,9 @@ flowchart TD
     B --> |true|N{Time in the <br> denominator?}:::white
     B --> |false|D{Is it involving <br>a variance or a<br> confidence <br> interval?}:::white
     D --> |true|G[STATISTICAL <br> PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP128.md'>VDP128</a>]
-    D --> |false|F[<a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT2.mmd'>DT2</a>]
+    D --> |false|DIM{Is it <br> dimensionless?}:::white
+    DIM --> |true|F[<a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT2.mmd'>DT2</a>]
+    DIM --> |false|Z[ATOMIC DERIVED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP126.md'>VDP126</a>]
     N --> |true|E{Measure of an <br> occurrence?}:::white
     E --> |false|K[FLUX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT5.mmd'> DT5</a>]
     E --> |true|J[EVENT RATE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP127.md'>VDP127</a>]
