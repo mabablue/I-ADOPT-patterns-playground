@@ -22,9 +22,10 @@ flowchart TD
     S0 -- true --> B2{What is the <br> denominator?}:::white
 
     %% PART 2: Volume & Mass
-    B2 -- Volume --> J{Is it count per <br> volume?}:::white
-    J -- true --> I[ENTITY <br> per VOLUME <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP141.md'>VDP141</a>]
-    J -- false --> M[CONCENTRATION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP142.md'>VDP142</a>]
+    B2 -- Volume --> J{What is the <br> numerator?}:::white
+    J -- Entity --> I[ENTITY <br> per VOLUME <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP141.md'>VDP141</a>]
+    J -- Amount of Substance --> M[AMOUNT OF <br> SUBSTANCE CONCENTRATION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP142.md'>VDP142</a>]
+    J -- Mass --> MN[MASS OF <br> CONCENTRATION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP141.md'>VDP141</a>]
 
     B2 -- Mass --> E{What is the <br> numerator?}:::white
     E -- Amount of Substance --> P[MOLALITY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP143.md'>VDP143</a>]
@@ -65,6 +66,7 @@ flowchart TD
     LM --> N
     LS --> N
     LE --> N
+    MN --> N
 
 
     %% Terminal Pattern Routing
