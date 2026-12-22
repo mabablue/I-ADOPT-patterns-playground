@@ -1,6 +1,6 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
-- id: [ODP01](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP01.md)
+- id: [ODP01](https://w3id.org/iadopt/pattern/ODP01)
 - name: event
 - definition: A bounded spatio-temporal occurrence, action, or change of state.
 - design: Single entity.

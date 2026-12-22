@@ -1,6 +1,6 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
-- id: [ODP07](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP07.md)
+- id: [ODP07](https://w3id.org/iadopt/pattern/ODP07)
 - name: property
 - definition: A property taking the role of the observed object when there is a property of a property. 
 - design: Single entity.

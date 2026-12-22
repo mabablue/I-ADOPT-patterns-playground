@@ -1,6 +1,6 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
-- id: [ODP08](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP08.md)
+- id: [ODP08](https://w3id.org/iadopt/pattern/ODP08)
 - name: variable
 - definition: A variable taking the role of the observed object. 
 - design: Single entity.

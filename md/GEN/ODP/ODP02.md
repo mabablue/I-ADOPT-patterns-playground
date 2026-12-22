@@ -1,6 +1,6 @@
 - type: Design Pattern
 - subtype: ObjectOfInterest Design Pattern
-- id: [ODP02](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP02.md)
+- id: [ODP02](https://w3id.org/iadopt/pattern/ODP02)
 - name: process
 - definition: A dynamic, time-bound phenomenon or activity that unfolds over time and involves changes, movements, or interactions among participating objects.
 - design: Single entity.

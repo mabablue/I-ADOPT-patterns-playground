@@ -1,7 +1,7 @@
 - type: Design Pattern
 - subtype: Matrix Design Pattern
-- id: [MDP03](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/MDP/MDP03.md)
+- id: [MDP03](https://w3id.org/iadopt/pattern/MDP03)
 - name: artificial container
 - definition: A matrix is required when the Object of Interest is contained in an artificial vessel.
 - design: The matrix is single. 
-- gh_issue: issue #142
+- gh_issue: [issue #165](https://github.com/mabablue/I-ADOPT-examples-playground/issues/165)

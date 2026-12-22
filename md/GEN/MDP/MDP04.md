@@ -1,7 +1,7 @@
 - type: Design Pattern
 - subtype: Matrix Design Pattern
-- id: [MDP04](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/MDP/MDP04.md)
+- id: [MDP04](https://w3id.org/iadopt/pattern/MDP04)
 - name: natural process
 - definition: A phenomena in which the object is involved.
 - design: The matrix represents a a natural phenomena. Single.
-- gh_issue: issue #142
+- gh_issue: [issue #141](https://github.com/mabablue/I-ADOPT-examples-playground/issues/141)

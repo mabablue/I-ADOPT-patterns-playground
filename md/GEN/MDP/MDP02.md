@@ -1,7 +1,7 @@
 - type: Design Pattern
 - subtype: Matrix Design Pattern
-- id: [MDP02](https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/MDP/MDP02.md)
+- id: [MDP02](https://w3id.org/iadopt/pattern/MDP02)
 - name: natural container
 - definition: A matrix is required when the object of interest is contained in a natural body.
 - design: The matrix represents an enclosing or hosting natural body containing the target entity.
-- gh_issue: issue #142
+- gh_issue: [issue #171](https://github.com/mabablue/I-ADOPT-examples-playground/issues/171)
