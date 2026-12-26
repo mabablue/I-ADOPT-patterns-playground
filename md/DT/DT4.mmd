@@ -2,9 +2,7 @@ flowchart TD
     A[Derived quantitative <br> property] --> B{Is the unit a <br> ratio?<br>Check the units}:::white
 
     %% Non-ratio branch
-    B --> |false|AB{Is it an intrinsic, <br> inherent <br> characteristic?}:::white
-    AB --> |true|Y[INTRINSIC <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP125.md'>VDP125</a>]
-    AB --> |false|D{Is it involving <br> a variance or a <br> confidence <br> interval?}:::white
+    B --> |false|D{Is it involving <br> a variance or a <br> confidence <br> interval?}:::white
     D --> |true|G[STATISTICAL <br> PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP128.md'>VDP128</a>]
     D --> |false|DM{Is it <br> dimensionless?}:::white
     DM --> |true|F[<a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT2.mmd'>DT2</a>]
@@ -24,9 +22,8 @@ flowchart TD
     Q --> |true|S{Is it cover?}:::white
     S --> |true|X[COVER <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP110.md'>VDP110</a>]
     S --> |false|V[FRACTION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP111.md'>VDP111</a>]
-    
-    Y -->BC[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
-    Z -->BC
+
+    Z -->BC[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
     G -->BC
     J -->BC
     L -->CD[TWO EQUAL <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP04.md'>ODP04</a>]:::satblue 
