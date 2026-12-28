@@ -13,3 +13,17 @@ flowchart TD
     CD -- Amount of Substance --> F[AMOUNT OF SUBSTANCE <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP136.md'>VDP136</a>]
     CD -- Entity --> K[ENTITY <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP137.md'>VDP137</a>]
     CD -- Mass --> T[MASS <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP138.md'>VDP138</a>]
+        %% Rule B & C (Material substance/phase denominator) -> RATIO / AsymmetricSystem (VDP05)
+    FG --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP05.md'>ODP05</a>]:::satblue
+    KI --> N
+    TR --> N
+    LM --> N
+
+
+
+    %% Terminal Pattern Routing
+    %% Rule A (Geometric extent), Count per Volume, & Intrinsic -> SINGLE (VDP33)
+    F --> O[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
+    K --> O
+    T --> O
+
