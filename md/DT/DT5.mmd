@@ -2,7 +2,9 @@
 title: DT5 TIME-BASED RATES
 ---
 flowchart TD
-    A[FLUX: Time-based <br> Rate with <br> Physical Quantity <br> in the Numerator] --> B{mass or volume <br> in the <br> denominator?}:::white
+    A[FLUX: Time-based <br> Rate with <br> Physical Quantity <br> in the Numerator] --> AB{Measure of an occurence?}:::white
+    AB --> |true|BC[EVENT RATE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP127.md'>VDP127</a] 
+    AB --> |false|B{mass or volume <br> in the <br> denominator?}:::white
     B --> |false|C{What is the <br> numerator?}:::white
     C -- Energy/Quantum--> D[FLUX SIMPLIFIED <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP132.md'>VDP132</a>]
     C -- Length --> E{Is it a vector <br> quantity?}:::white
