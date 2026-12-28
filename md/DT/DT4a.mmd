@@ -6,8 +6,8 @@ flowchart TD
 
     %% Non-ratio branch (all four DT4 terminal VDPs live here)
     B --> |false|D{Is it involving <br> a variance or a <br> confidence <br> interval?}:::white
-    D --> |true|G[STATISTICAL <br> PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP128.md'>VDP128</a>]
     D --> |false|ANG{Is it an angular <br> or directional <br> measure?}:::white
+    D --> |true|G[STATISTICAL <br> PROPERTY <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP128.md'>VDP128</a>]
     ANG --> |true|R{Is one of the <br> two an external <br> reference?}:::white
     R --> |false|L[ANGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP129.md'>VDP129</a>]
     R --> |true|M[DIRECTION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP130.md'>VDP130</a>]
