@@ -14,8 +14,10 @@ flowchart TD
     E --> |false|K[FLUX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT5.mmd'>DT5</a>]
     E --> |true|J[EVENT RATE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP127.md'>VDP127</a>]
     N --> |false|O{Involving <br> different <br> quantities?}:::white
-    O --> |true|P[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT6.mmd'>DT6</a>]
+    O --> |true|P{Involves more than <br> one substance / entity? <br> e.g. mixture, solute/matrix}:::white
     O --> |false|Q{Involving <br> different <br> physical <br> entities?}:::white
+    P --> |true|PQ[FLUX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT7.mmd'>DT7</a>]
+    P --> |false|PR[FLUX <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT6.mmd'>DT6</a>]
     Q --> |false|R{Is one of the <br> two an external <br> reference?}:::white
     R --> |false|L[ANGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP129.md'>VDP129</a>]
     R --> |true|M[DIRECTION <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP130.md'>VDP130</a>]
