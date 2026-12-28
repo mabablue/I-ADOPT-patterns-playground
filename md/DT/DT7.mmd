@@ -23,17 +23,8 @@ flowchart TD
     LN -- Amount of Substance --> LS[AMOUNT OF SUBSTANCE <br> per LENGTH <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP151.md'>VDP151</a>]
 
     %% PART 4: Area (constrained vs unconstrained)
-    B2 -- Area --> C{CONTENT: <br> Is area constrained?}:::white
-    C -- true --> EF{What is the <br> numerator?}:::white
-    C -- false --> CD{What is the <br> numerator?}:::white
+    B2 -- Area --> C[<a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/DT/DT8.mmd'>DT8</a>]
 
-    EF -- Amount of Substance --> FG[AMOUNT OF SUBSTANCE <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP146.md'>VDP146</a>]
-    EF -- Entity --> KI[ENTITY <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP147.md'>VDP147</a>]
-    EF -- Mass --> TR[MASS <br> per AREA CONST <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP148.md'>VDP148</a>]
-
-    CD -- Amount of Substance --> F[AMOUNT OF SUBSTANCE <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP136.md'>VDP136</a>]
-    CD -- Entity --> K[ENTITY <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP137.md'>VDP137</a>]
-    CD -- Mass --> T[MASS <br> per AREA <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/VDP/VDP138.md'>VDP138</a>]
 
         %% Rule B & C (Material substance/phase denominator) -> RATIO / AsymmetricSystem (VDP05)
     P --> N[RATIO <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP05.md'>ODP05</a>]:::satblue
@@ -42,20 +33,12 @@ flowchart TD
     M --> N
     I --> N 
     U --> N
-    FG --> N
-    KI --> N
-    TR --> N
     LM --> N
     LS --> N
     LE --> N
     MN --> N
 
 
-    %% Terminal Pattern Routing
-    %% Rule A (Geometric extent), Count per Volume, & Intrinsic -> SINGLE (VDP33)
-    F --> O[SINGLE <br> <a href='https://github.com/mabablue/I-ADOPT-patterns-playground/blob/main/md/GEN/ODP/ODP03.md'>ODP03</a>]:::satblue
-    K --> O
-    T --> O
 
 
 
